@@ -13,8 +13,6 @@ public partial class TodoMapper
     [MapperIgnoreSource(nameof(TodoInternal.IsComplete))]
     public partial TodoListEntryRead ToListEntryRead(TodoInternal todo);
 
-    public ImmutableArray<TodoListEntryRead> ToListRead(IReadOnlyCollection<TodoInternal> todos)
-    {
-        return todos.Select(ToListEntryRead).ToImmutableArray();
-    }
+
+    public partial ImmutableArray<TodoListEntryRead> ToListRead(IReadOnlyCollection<TodoInternal> todos);
 }

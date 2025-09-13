@@ -8,7 +8,7 @@ public record TodoInternal
     public required string Title { get; init; }
     public DateOnly? DueBy { get; init; }
     public bool IsComplete { get; init; } = false;
-    public IReadOnlyCollection<Author> Authors { get; init; } = [];
+    public ImmutableList<Author> Authors { get; init; } = [];
 
     public record Author
     {
